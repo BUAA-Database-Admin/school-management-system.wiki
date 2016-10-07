@@ -35,7 +35,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 1. __id__ `INT, PK, A_I` (contact id)
 1. __user_id__ `INT(8) US, UK, FK_contact_user_id` (user id number, e.g. _14211065_)
 1. __email__ `VARCHAR(48)` (email address, e.g. _739624670@qq.com_)
-1. __tel__ `VARCHAR(14)` (landline telephone number, e.g. _042112345678_)
+1. __telephone__ `VARCHAR(14)` (landline telephone number, e.g. _042112345678_)
 1. __mobile__ `VARCHAR(14)` (mobile phone number, e.g. _+8613204210266_)
 
 ## table: admin
