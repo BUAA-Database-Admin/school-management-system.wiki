@@ -41,7 +41,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 ## table: admin
 > `admin` table holds information of admins (school admins and system admins)
 
-1. __user_id__ `INT(8) US, PK, FK_admin_user_id` (user id number of admin, e.g. _14211065_)
+1. __user_id__ `INT(8) US, PK, FK_admin_user_id, NN` (user id number of admin, e.g. _14211065_)
 1. __role__ `ENUM('School', 'System'), NN` (admin role, e.g. _School_)
 
 ## table: course
