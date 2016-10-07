@@ -27,7 +27,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 1. __password__ `char(32) NN` (user password)
 1. __salt__ `char(4) NN (salt for password)`
 1. __fails__ `TINYINT(1) US, DEFAULT 0` (number of certification failures, e.g. _1_)
-1. __last_fail__ `TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP` (last time certification failures, e.g. _2016-10-07 23:18:27_)
+1. __last_fail__ `TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP` (last time certification fails, e.g. _2016-10-07 23:18:27_)
 
 ## table: contact
 > `contact` table holds contacts of users
