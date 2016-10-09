@@ -25,7 +25,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 
 1. __user_id__ `INT(8) US, PK, FK_login_user_id` (user id number, e.g. _14211065_)
 1. __password__ `char(32) NN` (user password)
-1. __salt__ `char(4) NN (salt for password)`
+1. __salt__ `char(8) NN (salt for password)`
 1. __fails__ `TINYINT(1) US, DEFAULT 0` (number of certification failures, e.g. _1_)
 1. __last_fail__ `TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP` (last time certification fails, e.g. _2016-10-07 23:18:27_)
 
