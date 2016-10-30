@@ -11,7 +11,7 @@ __Note:__ The following table holds the abbreviations used when defining the tab
 Foreign key naming convention: `FK_[referencing table]_[referenced table]_[referencing field]`
 
 ## table: user
-> `user` table holds basic information of users (students and teachers)
+> `user` table holds user basic information (students and teachers)
 
 1. __id__ `INT(8) US, PK` (user id number, e.g. _14211065_)
 1. __name__ `NVARCHAR(32), UK, NN` (user name, e.g. _于济凡_)
@@ -21,7 +21,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 1. __role__ `ENUM('Student', 'Teacher'), NN` (user role, e.g. _Student_)
 
 ## table: login
-> `login` table holds login information of users
+> `login` table holds user login information
 
 1. __user_id__ `INT(8) US, PK, FK_login_user_id` (user id number, e.g. _14211065_)
 1. __password__ `char(32) NN` (user password)
@@ -30,7 +30,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 1. __last_fail__ `TIMESTAMP, ON UPDATE CURRENT_TIMESTAMP` (last time certification fails, e.g. _2016-10-07 23:18:27_)
 
 ## table: contact
-> `contact` table holds contacts of users
+> `contact` table holds user contacts
 
 1. __id__ `INT, PK, A_I` (contact id)
 1. __user_id__ `INT(8) US, UK, FK_contact_user_id, NN` (user id number, e.g. _14211065_)
@@ -39,20 +39,27 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 1. __mobile__ `VARCHAR(14)` (mobile phone number, e.g. _+8613204210266_)
 
 ## table: admin
-> `admin` table holds information of admins (school admins and system admins)
+> `admin` table holds admin information (school admins and system admins)
 
 1. __user_id__ `INT(8) US, PK, FK_admin_user_id` (user id number of admin, e.g. _14211065_)
 1. __role__ `ENUM('School', 'System'), NN` (admin role, e.g. _School_)
 
 ## table: course
-> `course` table holds information of courses
+> `course` table holds course information
 
 1. __id__ `INT, PK, A_I` (course id)
 1. __name__ `NVARCHAR(32), UK, NN` (course name, e.g. _Database Admin_)
 1. __credit__ `TINYINT(1), NN` (course credit, e.g. _1_)
 
 ## table: department
-> `department` table holds information of departments
+> `department` table holds department information
 
 1. __id__ `INT, PK, A_I` (department id)
 1. __name__ `NVARCHAR(32), UK, NN` (department name, e.g. _软件工程_)
+
+## table: course_selection
+> `grade` table holds information of course selection
+
+1. __user_id__ `INT(8) US, PK, FK_cs_user_id` (user id number, e.g. _14211065_)
+1. __course_id__ `INT, PK, FK_cs_course_id` (course id)
+1. __grade__ `TINYINT US` (course grade, e.g. _98_)
