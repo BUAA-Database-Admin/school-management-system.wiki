@@ -62,4 +62,4 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 
 1. __user_id__ `INT(8) US, PK, FK_cs_user_id` (user id number, e.g. _14211065_)
 1. __course_id__ `INT, PK, FK_cs_course_id` (course id)
-1. __grade__ `TINYINT US` (course grade, e.g. _98_)
+1. __grade__ `TINYINT US, DEFAULT 0` (course grade, e.g. _98_)
