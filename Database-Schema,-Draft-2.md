@@ -33,7 +33,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 > `contact` table holds user contacts
 
 1. __id__ `INT, PK, A_I` (contact id)
-1. __user_id__ `INT(8) US, UK, FK_contact_user_id, NN` (user id number, e.g. _14211065_)
+1. __user_id__ `INT(8) US, FK_contact_user_id, NN` (user id number, e.g. _14211065_)
 1. __email__ `VARCHAR(48)` (email address, e.g. _739624670@qq.com_)
 1. __telephone__ `VARCHAR(14)` (landline telephone number, e.g. _042112345678_)
 1. __mobile__ `VARCHAR(14)` (mobile phone number, e.g. _+8613204210266_)
@@ -48,6 +48,7 @@ Foreign key naming convention: `FK_[referencing table]_[referenced table]_[refer
 > `course` table holds course information
 
 1. __id__ `INT, PK, A_I` (course id)
+1. __user_id__ `INT(8) US, FK_course_user_id, NN` (teacher id, e.g. _00000001_)
 1. __name__ `NVARCHAR(32), UK, NN` (course name, e.g. _Database Admin_)
 1. __credit__ `TINYINT(1), NN` (course credit, e.g. _1_)
 
